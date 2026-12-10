@@ -630,3 +630,5 @@ svg.fill{fill:currentColor; stroke:none}
   .cat-tiles{grid-template-columns:repeat(2,1fr)}
   .book-aside{position:static}
 }
+.book-panel{box-shadow:var(--sh-2)}
+@media (max-width:760px){ .book-aside{order:2} .book-panel{order:1} }
